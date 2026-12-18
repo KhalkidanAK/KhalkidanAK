@@ -1,222 +1,174 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Khalkidan — Information Science Student at Haramaya University">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Khalkidan — 3rd-Year Information Science Student at Haramaya University">
+  <title>Khalkidan — Information Science Student at Haramaya University</title>
   <defs>
-    <!-- Emerald & Slate Dark Background Gradient -->
-    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090f1d"/>
-      <stop offset="52%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#0a2220"/>
+    <linearGradient id="hd-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060c18"/>
+      <stop offset="48%" stop-color="#0c1527"/>
+      <stop offset="100%" stop-color="#072220"/>
     </linearGradient>
 
-    <!-- Soft Emerald Ambient Glows -->
-    <radialGradient id="glow-right" cx="82%" cy="32%" r="48%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#0d9488" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    <radialGradient id="hd-orb1" cx="76%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#0d9488" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0c1527" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="glow-left" cx="14%" cy="88%" r="42%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    <radialGradient id="hd-orb2" cx="12%" cy="18%" r="44%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0c1527" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Emerald Accent Bar Gradient -->
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+    <radialGradient id="hd-orb3" cx="50%" cy="105%" r="42%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0c1527" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="hd-top" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#059669" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#10b981"/>
-      <stop offset="65%" stop-color="#34d399"/>
-      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0.2"/>
+      <stop offset="18%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#6ee7b7"/>
+      <stop offset="82%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Subtle Card Frame Gradient -->
-    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#334155" stop-opacity="0.7"/>
-      <stop offset="50%" stop-color="#10b981" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.7"/>
+    <linearGradient id="hd-name" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
     </linearGradient>
 
-    <!-- Data Grid Pattern -->
-    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-width="0.6" stroke-opacity="0.07"/>
+    <linearGradient id="hd-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.85"/>
+      <stop offset="48%" stop-color="#10b981" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="hd-win" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111c32" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#0b1324" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <pattern id="hd-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#64748b" fill-opacity="0.22"/>
     </pattern>
 
-    <!-- Clip for Rounded Banner -->
-    <clipPath id="rounded-dark">
-      <rect x="0" y="0" width="1200" height="320" rx="18" ry="18"/>
+    <clipPath id="hd-clip">
+      <rect x="0" y="0" width="1200" height="360" rx="22" ry="22"/>
     </clipPath>
 
     <style>
-      .font-sans {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      }
-      .font-mono {
-        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-      }
-      .title {
-        font-size: 56px;
-        font-weight: 800;
-        fill: #f8fafc;
-        letter-spacing: -1.4px;
-      }
-      .subtitle {
-        font-size: 20px;
-        font-weight: 500;
-        fill: #cbd5e1;
-        letter-spacing: -0.2px;
-      }
-      .tagline {
-        font-size: 14.5px;
-        font-weight: 500;
-        fill: #6ee7b7;
-        letter-spacing: 0.4px;
-      }
-      .pill-text {
-        font-size: 12.5px;
-        font-weight: 600;
-        fill: #a7f3d0;
-        letter-spacing: 0.5px;
-      }
-      .meta-text {
-        font-size: 13px;
-        font-weight: 500;
-        fill: #94a3b8;
-      }
-      .pulse {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: pulseGlow 3.6s ease-in-out infinite;
-      }
-      .float-slow {
-        animation: floatNode 7s ease-in-out infinite;
-      }
-      .float-mid {
-        animation: floatNode 5.4s ease-in-out infinite reverse;
-      }
-      .draw-line {
-        stroke-dasharray: 180;
-        stroke-dashoffset: 180;
-        animation: dashFlow 8s linear infinite;
-      }
-      .blink {
-        animation: cursorBlink 1.2s steps(1) infinite;
-      }
-      @keyframes pulseGlow {
-        0%, 100% { opacity: 0.95; transform: scale(1); }
-        50% { opacity: 0.45; transform: scale(1.38); }
-      }
-      @keyframes floatNode {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-7px); }
-      }
-      @keyframes dashFlow {
-        0% { stroke-dashoffset: 360; opacity: 0.15; }
-        50% { opacity: 0.7; }
-        100% { stroke-dashoffset: 0; opacity: 0.15; }
-      }
-      @keyframes cursorBlink {
-        0%, 49% { opacity: 1; }
-        50%, 100% { opacity: 0; }
-      }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 3.2s ease-in-out infinite; }
+      .floatA { animation: floatY 6.4s ease-in-out infinite; }
+      .floatB { animation: floatY 5.2s ease-in-out infinite reverse; }
+      .blink { animation: blink 1.15s steps(1) infinite; }
+      .shimmer { stroke-dasharray: 120 260; animation: flow 7s linear infinite; }
+      @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.45); opacity: 0.45; } }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes flow { from { stroke-dashoffset: 380; } to { stroke-dashoffset: 0; } }
       @media (prefers-reduced-motion: reduce) {
-        .pulse, .float-slow, .float-mid, .draw-line, .blink {
-          animation: none;
-        }
+        .pulse, .floatA, .floatB, .blink, .shimmer { animation: none; }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#rounded-dark)">
-    <!-- Base Layers -->
-    <rect width="1200" height="320" fill="url(#bg-dark)"/>
-    <rect width="1200" height="320" fill="url(#grid-dark)"/>
-    <rect width="1200" height="320" fill="url(#glow-right)"/>
-    <rect width="1200" height="320" fill="url(#glow-left)"/>
+  <g clip-path="url(#hd-clip)">
+    <rect width="1200" height="360" fill="url(#hd-bg)"/>
+    <rect width="1200" height="360" fill="url(#hd-dots)"/>
+    <rect width="1200" height="360" fill="url(#hd-orb1)"/>
+    <rect width="1200" height="360" fill="url(#hd-orb2)"/>
+    <rect width="1200" height="360" fill="url(#hd-orb3)"/>
 
-    <!-- Top Emerald Accent Line -->
-    <rect x="0" y="0" width="1200" height="3.5" fill="url(#accent-line)"/>
+    <!-- Subtle Decorative Rings behind right window -->
+    <circle cx="935" cy="180" r="195" fill="none" stroke="#10b981" stroke-opacity="0.11" stroke-width="1"/>
+    <circle cx="935" cy="180" r="150" fill="none" stroke="#34d399" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="6 8"/>
+    <circle cx="935" cy="180" r="195" fill="none" stroke="#6ee7b7" stroke-opacity="0.45" stroke-width="1.6" stroke-linecap="round" class="shimmer"/>
 
-    <!-- Right-side Abstract Information Systems Network Graphic -->
-    <g opacity="0.92" transform="translate(805, 32)">
-      <!-- Subtle Outer Rings -->
-      <circle cx="205" cy="128" r="122" fill="none" stroke="#1e293b" stroke-width="1"/>
-      <circle cx="205" cy="128" r="88" fill="none" stroke="#10b981" stroke-width="0.9" stroke-opacity="0.22" stroke-dasharray="5 6"/>
-
-      <!-- Connection Edges -->
-      <g stroke="#334155" stroke-width="1.2">
-        <line x1="88" y1="62" x2="205" y2="128"/>
-        <line x1="205" y1="128" x2="318" y2="74"/>
-        <line x1="205" y1="128" x2="305" y2="196"/>
-        <line x1="205" y1="128" x2="108" y2="206"/>
-        <line x1="88" y1="62" x2="198" y2="34"/>
-        <line x1="198" y1="34" x2="318" y2="74"/>
-        <line x1="108" y1="206" x2="212" y2="232"/>
-        <line x1="212" y1="232" x2="305" y2="196"/>
-      </g>
-
-      <!-- Animated Signal Pulses along Edges -->
-      <g fill="none" stroke="#34d399" stroke-width="1.6" stroke-linecap="round">
-        <path class="draw-line" d="M 88 62 L 205 128 L 318 74"/>
-        <path class="draw-line" style="animation-delay: -4s" d="M 108 206 L 205 128 L 305 196"/>
-      </g>
-
-      <!-- Mini Glass Card: Data / IS Module -->
-      <g class="float-slow">
-        <rect x="132" y="92" width="146" height="72" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.2"/>
-        <circle cx="150" cy="108" r="3" fill="#10b981"/>
-        <circle cx="160" cy="108" r="3" fill="#34d399" fill-opacity="0.6"/>
-        <circle cx="170" cy="108" r="3" fill="#475569"/>
-        <text x="148" y="132" class="font-mono" font-size="11.5" fill="#e2e8f0" font-weight="600">role: &quot;InfoSci&quot;</text>
-        <text x="148" y="149" class="font-mono" font-size="11" fill="#6ee7b7">year: 3  |  HU</text>
-      </g>
-
-      <!-- Mini Floating Metric Pill -->
-      <g class="float-mid">
-        <rect x="266" y="48" width="96" height="44" rx="10" fill="#111b2e" fill-opacity="0.9" stroke="#334155" stroke-width="1"/>
-        <rect x="280" y="70" width="8" height="10" rx="2" fill="#059669"/>
-        <rect x="293" y="64" width="8" height="16" rx="2" fill="#10b981"/>
-        <rect x="306" y="58" width="8" height="22" rx="2" fill="#34d399"/>
-        <rect x="319" y="66" width="8" height="14" rx="2" fill="#14b8a6"/>
-        <rect x="332" y="61" width="8" height="19" rx="2" fill="#6ee7b7"/>
-      </g>
-
-      <!-- Mini Database Stack Node -->
-      <g class="float-slow" style="animation-delay: -2s">
-        <rect x="52" y="182" width="88" height="46" rx="10" fill="#111b2e" fill-opacity="0.9" stroke="#334155" stroke-width="1"/>
-        <ellipse cx="96" cy="196" rx="18" ry="5" fill="none" stroke="#34d399" stroke-width="1.4"/>
-        <path d="M 78 196 L 78 212 A 18 5 0 0 0 114 212 L 114 196" fill="none" stroke="#10b981" stroke-width="1.4"/>
-        <path d="M 78 204 A 18 5 0 0 0 114 204" fill="none" stroke="#10b981" stroke-width="1" stroke-opacity="0.7"/>
-      </g>
-
-      <!-- Network Nodes -->
-      <circle cx="88" cy="62" r="4.5" fill="#10b981" class="pulse"/>
-      <circle cx="198" cy="34" r="3.5" fill="#34d399"/>
-      <circle cx="305" cy="196" r="4" fill="#14b8a6"/>
-      <circle cx="212" cy="232" r="3.5" fill="#6ee7b7"/>
-    </g>
+    <!-- Top glowing hairline -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#hd-top)"/>
 
     <!-- Left Content Stack -->
-    <g transform="translate(68, 56)">
-      <!-- Status Badge Pill -->
-      <rect x="0" y="0" width="286" height="30" rx="15" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
-      <circle cx="16" cy="15" r="4.2" fill="#34d399" class="pulse"/>
-      <text x="29" y="19.5" class="font-mono pill-text">OPEN TO LEARN &amp; COLLABORATE</text>
+    <g transform="translate(68, 52)">
+      <!-- Eyebrow pill -->
+      <rect x="0" y="0" width="308" height="32" rx="16" fill="#064e3b" fill-opacity="0.52" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.1"/>
+      <circle cx="18" cy="16" r="4.2" fill="#34d399" class="pulse"/>
+      <text x="32" y="20.5" class="mono" font-size="12" font-weight="600" fill="#a7f3d0" letter-spacing="0.7">HARAMAYA UNIVERSITY  ·  YEAR 3</text>
 
-      <!-- Main Name -->
-      <text x="0" y="96" class="font-sans title">Khalkidan<tspan fill="#10b981">.</tspan></text>
+      <!-- Hero Greeting + Name -->
+      <text x="2" y="72" class="mono" font-size="15" font-weight="500" fill="#6ee7b7" letter-spacing="1.2">HELLO, I&apos;M</text>
+      <text x="0" y="136" class="sans" font-size="72" font-weight="800" fill="url(#hd-name)" letter-spacing="-2.2">Khalkidan<tspan fill="#10b981">.</tspan></text>
 
-      <!-- Education & Role -->
-      <text x="2" y="132" class="font-sans subtitle">3rd-Year Information Science Student · Haramaya University</text>
+      <!-- Subtitle -->
+      <text x="2" y="176" class="sans" font-size="22" font-weight="500" fill="#cbd5e1" letter-spacing="-0.2">Information Science Student &amp; Aspiring Builder</text>
 
-      <!-- Emerald Accent Rule -->
-      <rect x="2" y="152" width="76" height="3" rx="1.5" fill="#10b981"/>
+      <!-- Accent bar -->
+      <rect x="2" y="196" width="96" height="3.5" rx="1.75" fill="#10b981"/>
+      <rect x="106" y="196" width="18" height="3.5" rx="1.75" fill="#34d399" opacity="0.55"/>
+      <rect x="132" y="196" width="8" height="3.5" rx="1.75" fill="#6ee7b7" opacity="0.35"/>
 
-      <!-- Focus Areas -->
-      <text x="2" y="182" class="font-mono tagline">Information Systems  •  Data  •  Full-Stack Web Development<tspan class="blink" fill="#34d399"> _</tspan></text>
+      <!-- Focus mono line -->
+      <text x="2" y="229" class="mono" font-size="14.5" font-weight="500" fill="#94a3b8">Information Systems  <tspan fill="#10b981">•</tspan>  Data  <tspan fill="#10b981">•</tspan>  Full-Stack Web<tspan class="blink" fill="#34d399"> _</tspan></text>
 
-      <!-- Handle Footer -->
-      <text x="2" y="216" class="font-mono meta-text">github.com/KhalkidanAK</text>
+      <!-- Minimal Handle & Location Chips -->
+      <g transform="translate(2, 248)">
+        <rect x="0" y="0" width="166" height="28" rx="8" fill="#0f172a" fill-opacity="0.82" stroke="#1e293b" stroke-width="1"/>
+        <text x="14" y="18.5" class="mono" font-size="12" fill="#cbd5e1">@KhalkidanAK</text>
+
+        <rect x="178" y="0" width="170" height="28" rx="8" fill="#0f172a" fill-opacity="0.82" stroke="#1e293b" stroke-width="1"/>
+        <circle cx="192" cy="14" r="3.2" fill="#10b981"/>
+        <text x="203" y="18.5" class="mono" font-size="12" fill="#a7f3d0">Open to Collaborate</text>
+      </g>
     </g>
+
+    <!-- Right Glassmorphic Code Card -->
+    <g transform="translate(722, 62)" class="floatA">
+      <!-- Outer soft shadow frame -->
+      <rect x="8" y="12" width="408" height="226" rx="18" fill="#000000" fill-opacity="0.35"/>
+      <!-- Card -->
+      <rect x="0" y="0" width="408" height="226" rx="16" fill="url(#hd-win)" stroke="#10b981" stroke-opacity="0.42" stroke-width="1.2"/>
+      <!-- Title bar -->
+      <path d="M 0 16 A 16 16 0 0 1 16 0 L 392 0 A 16 16 0 0 1 408 16 L 408 40 L 0 40 Z" fill="#0f172a" fill-opacity="0.72"/>
+      <line x1="0" y1="40" x2="408" y2="40" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="22" cy="20" r="5" fill="#f43f5e" fill-opacity="0.82"/>
+      <circle cx="38" cy="20" r="5" fill="#f59e0b" fill-opacity="0.82"/>
+      <circle cx="54" cy="20" r="5" fill="#10b981" fill-opacity="0.92"/>
+      <text x="204" y="24.5" text-anchor="middle" class="mono" font-size="12" fill="#94a3b8">khalkidan.profile.ts</text>
+
+      <!-- Code Lines -->
+      <g transform="translate(22, 68)" class="mono" font-size="13.2">
+        <text x="0" y="0"><tspan fill="#34d399">const</tspan> <tspan fill="#e2e8f0">student</tspan> <tspan fill="#64748b">=</tspan> <tspan fill="#94a3b8">{</tspan></text>
+        <text x="18" y="26"><tspan fill="#94a3b8">name:</tspan>       <tspan fill="#a7f3d0">&quot;Khalkidan&quot;</tspan><tspan fill="#64748b">,</tspan></text>
+        <text x="18" y="52"><tspan fill="#94a3b8">university:</tspan> <tspan fill="#a7f3d0">&quot;Haramaya University&quot;</tspan><tspan fill="#64748b">,</tspan></text>
+        <text x="18" y="78"><tspan fill="#94a3b8">degree:</tspan>     <tspan fill="#a7f3d0">&quot;B.Sc. Information Science&quot;</tspan><tspan fill="#64748b">,</tspan></text>
+        <text x="18" y="104"><tspan fill="#94a3b8">year:</tspan>       <tspan fill="#38bdf8">3</tspan><tspan fill="#64748b">,</tspan></text>
+        <text x="18" y="130"><tspan fill="#94a3b8">focus:</tspan>      <tspan fill="#64748b">[</tspan><tspan fill="#6ee7b7">&quot;IS&quot;</tspan><tspan fill="#64748b">, </tspan><tspan fill="#6ee7b7">&quot;Data&quot;</tspan><tspan fill="#64748b">, </tspan><tspan fill="#6ee7b7">&quot;Full-Stack&quot;</tspan><tspan fill="#64748b">]</tspan></text>
+        <text x="0" y="152"><tspan fill="#94a3b8">};</tspan></text>
+      </g>
+    </g>
+
+    <!-- Floating micro pill: Data Bars -->
+    <g transform="translate(1078, 38)" class="floatB">
+      <rect x="0" y="0" width="76" height="40" rx="10" fill="#0f1b2f" stroke="#1e293b" stroke-width="1"/>
+      <rect x="13" y="22" width="6" height="10" rx="2" fill="#059669"/>
+      <rect x="24" y="16" width="6" height="16" rx="2" fill="#10b981"/>
+      <rect x="35" y="11" width="6" height="21" rx="2" fill="#34d399"/>
+      <rect x="46" y="18" width="6" height="14" rx="2" fill="#14b8a6"/>
+      <rect x="57" y="13" width="6" height="19" rx="2" fill="#6ee7b7"/>
+    </g>
+
+    <!-- Floating micro pill: Database -->
+    <g transform="translate(684, 266)" class="floatB" style="animation-delay: -2.2s">
+      <rect x="0" y="0" width="66" height="46" rx="11" fill="#0f1b2f" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+      <ellipse cx="33" cy="15" rx="14" ry="4.5" fill="none" stroke="#6ee7b7" stroke-width="1.5"/>
+      <path d="M 19 15 L 19 30 A 14 4.5 0 0 0 47 30 L 47 15" fill="none" stroke="#10b981" stroke-width="1.5"/>
+      <path d="M 19 22.5 A 14 4.5 0 0 0 47 22.5" fill="none" stroke="#34d399" stroke-width="1.1" stroke-opacity="0.75"/>
+    </g>
+
+    <!-- Bottom ambient edge -->
+    <rect x="0" y="357" width="1200" height="3" fill="url(#hd-top)" opacity="0.45"/>
   </g>
 
-  <!-- Crisp Outer Border -->
-  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.5" ry="17.5" fill="none" stroke="url(#border-grad)" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="21.5" ry="21.5" fill="none" stroke="url(#hd-border)" stroke-width="1.2"/>
 </svg>
