@@ -99,7 +99,8 @@
     </g>
 
     <!-- Right Clean Code Window Card -->
-    <g transform="translate(722, 62)" class="floatA">
+    <g transform="translate(722, 62)">
+      <g class="floatA">
       <rect x="6" y="12" width="408" height="226" rx="18" fill="#0f172a" fill-opacity="0.08"/>
       <rect x="0" y="0" width="408" height="226" rx="16" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.3"/>
       <path d="M 0 16 A 16 16 0 0 1 16 0 L 392 0 A 16 16 0 0 1 408 16 L 408 40 L 0 40 Z" fill="#f8fafc"/>
@@ -118,24 +119,29 @@
         <text x="18" y="130"><tspan fill="#64748b">focus:</tspan>      <tspan fill="#94a3b8">[</tspan><tspan fill="#059669">&quot;IS&quot;</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#059669">&quot;Data&quot;</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#059669">&quot;Full-Stack&quot;</tspan><tspan fill="#94a3b8">]</tspan></text>
         <text x="0" y="152"><tspan fill="#64748b">};</tspan></text>
       </g>
+      </g>
     </g>
 
     <!-- Floating Data Bars Pill -->
-    <g transform="translate(1078, 38)" class="floatB">
+    <g transform="translate(1078, 38)">
+      <g class="floatB">
       <rect x="0" y="0" width="76" height="40" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
       <rect x="13" y="22" width="6" height="10" rx="2" fill="#047857"/>
       <rect x="24" y="16" width="6" height="16" rx="2" fill="#059669"/>
       <rect x="35" y="11" width="6" height="21" rx="2" fill="#10b981"/>
       <rect x="46" y="18" width="6" height="14" rx="2" fill="#0d9488"/>
       <rect x="57" y="13" width="6" height="19" rx="2" fill="#34d399"/>
+      </g>
     </g>
 
     <!-- Floating DB Pill -->
-    <g transform="translate(684, 266)" class="floatB" style="animation-delay: -2.2s">
+    <g transform="translate(684, 266)">
+      <g class="floatB" style="animation-delay: -2.2s">
       <rect x="0" y="0" width="66" height="46" rx="11" fill="#ffffff" stroke="#6ee7b7" stroke-width="1"/>
       <ellipse cx="33" cy="15" rx="14" ry="4.5" fill="none" stroke="#047857" stroke-width="1.5"/>
       <path d="M 19 15 L 19 30 A 14 4.5 0 0 0 47 30 L 47 15" fill="none" stroke="#059669" stroke-width="1.5"/>
       <path d="M 19 22.5 A 14 4.5 0 0 0 47 22.5" fill="none" stroke="#10b981" stroke-width="1.1" stroke-opacity="0.75"/>
+      </g>
     </g>
 
     <rect x="0" y="357" width="1200" height="3" fill="url(#hl-top)" opacity="0.45"/>
