@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Khalkidan — Information Science Student at Haramaya University">
+  <defs>
+    <!-- Emerald & Slate Light Background Gradient -->
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="56%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#ecfdf5"/>
+    </linearGradient>
+
+    <!-- Soft Emerald Ambient Glows -->
+    <radialGradient id="glow-right-l" cx="82%" cy="32%" r="46%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="58%" stop-color="#14b8a6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-left-l" cx="12%" cy="90%" r="40%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Emerald Accent Bar Gradient -->
+    <linearGradient id="accent-line-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#059669"/>
+      <stop offset="65%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#0d9488" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <!-- Subtle Card Frame Gradient -->
+    <linearGradient id="border-grad-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="50%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+
+    <!-- Subtle Grid Pattern -->
+    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#64748b" stroke-width="0.6" stroke-opacity="0.09"/>
+    </pattern>
+
+    <!-- Clip for Rounded Banner -->
+    <clipPath id="rounded-light">
+      <rect x="0" y="0" width="1200" height="320" rx="18" ry="18"/>
+    </clipPath>
+
+    <style>
+      .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+      .font-mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      }
+      .title-l {
+        font-size: 56px;
+        font-weight: 800;
+        fill: #0f172a;
+        letter-spacing: -1.4px;
+      }
+      .subtitle-l {
+        font-size: 20px;
+        font-weight: 500;
+        fill: #334155;
+        letter-spacing: -0.2px;
+      }
+      .tagline-l {
+        font-size: 14.5px;
+        font-weight: 600;
+        fill: #047857;
+        letter-spacing: 0.35px;
+      }
+      .pill-text-l {
+        font-size: 12.5px;
+        font-weight: 600;
+        fill: #065f46;
+        letter-spacing: 0.5px;
+      }
+      .meta-text-l {
+        font-size: 13px;
+        font-weight: 500;
+        fill: #64748b;
+      }
+      .pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseGlow 3.6s ease-in-out infinite;
+      }
+      .float-slow {
+        animation: floatNode 7s ease-in-out infinite;
+      }
+      .float-mid {
+        animation: floatNode 5.4s ease-in-out infinite reverse;
+      }
+      .draw-line {
+        stroke-dasharray: 180;
+        stroke-dashoffset: 180;
+        animation: dashFlow 8s linear infinite;
+      }
+      .blink {
+        animation: cursorBlink 1.2s steps(1) infinite;
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.95; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.38); }
+      }
+      @keyframes floatNode {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+      @keyframes dashFlow {
+        0% { stroke-dashoffset: 360; opacity: 0.2; }
+        50% { opacity: 0.75; }
+        100% { stroke-dashoffset: 0; opacity: 0.2; }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse, .float-slow, .float-mid, .draw-line, .blink {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#rounded-light)">
+    <!-- Base Layers -->
+    <rect width="1200" height="320" fill="url(#bg-light)"/>
+    <rect width="1200" height="320" fill="url(#grid-light)"/>
+    <rect width="1200" height="320" fill="url(#glow-right-l)"/>
+    <rect width="1200" height="320" fill="url(#glow-left-l)"/>
+
+    <!-- Top Emerald Accent Line -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accent-line-l)"/>
+
+    <!-- Right-side Abstract Information Systems Network Graphic -->
+    <g opacity="0.96" transform="translate(805, 32)">
+      <!-- Subtle Outer Rings -->
+      <circle cx="205" cy="128" r="122" fill="none" stroke="#cbd5e1" stroke-width="1"/>
+      <circle cx="205" cy="128" r="88" fill="none" stroke="#059669" stroke-width="0.9" stroke-opacity="0.28" stroke-dasharray="5 6"/>
+
+      <!-- Connection Edges -->
+      <g stroke="#cbd5e1" stroke-width="1.2">
+        <line x1="88" y1="62" x2="205" y2="128"/>
+        <line x1="205" y1="128" x2="318" y2="74"/>
+        <line x1="205" y1="128" x2="305" y2="196"/>
+        <line x1="205" y1="128" x2="108" y2="206"/>
+        <line x1="88" y1="62" x2="198" y2="34"/>
+        <line x1="198" y1="34" x2="318" y2="74"/>
+        <line x1="108" y1="206" x2="212" y2="232"/>
+        <line x1="212" y1="232" x2="305" y2="196"/>
+      </g>
+
+      <!-- Animated Signal Pulses along Edges -->
+      <g fill="none" stroke="#059669" stroke-width="1.6" stroke-linecap="round">
+        <path class="draw-line" d="M 88 62 L 205 128 L 318 74"/>
+        <path class="draw-line" style="animation-delay: -4s" d="M 108 206 L 205 128 L 305 196"/>
+      </g>
+
+      <!-- Mini Card: Data / IS Module -->
+      <g class="float-slow">
+        <rect x="132" y="92" width="146" height="72" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#6ee7b7" stroke-width="1.3"/>
+        <circle cx="150" cy="108" r="3" fill="#059669"/>
+        <circle cx="160" cy="108" r="3" fill="#10b981" fill-opacity="0.65"/>
+        <circle cx="170" cy="108" r="3" fill="#cbd5e1"/>
+        <text x="148" y="132" class="font-mono" font-size="11.5" fill="#0f172a" font-weight="600">role: &quot;InfoSci&quot;</text>
+        <text x="148" y="149" class="font-mono" font-size="11" fill="#047857">year: 3  |  HU</text>
+      </g>
+
+      <!-- Mini Floating Metric Pill -->
+      <g class="float-mid">
+        <rect x="266" y="48" width="96" height="44" rx="10" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="1"/>
+        <rect x="280" y="70" width="8" height="10" rx="2" fill="#047857"/>
+        <rect x="293" y="64" width="8" height="16" rx="2" fill="#059669"/>
+        <rect x="306" y="58" width="8" height="22" rx="2" fill="#10b981"/>
+        <rect x="319" y="66" width="8" height="14" rx="2" fill="#0d9488"/>
+        <rect x="332" y="61" width="8" height="19" rx="2" fill="#34d399"/>
+      </g>
+
+      <!-- Mini Database Stack Node -->
+      <g class="float-slow" style="animation-delay: -2s">
+        <rect x="52" y="182" width="88" height="46" rx="10" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="1"/>
+        <ellipse cx="96" cy="196" rx="18" ry="5" fill="none" stroke="#059669" stroke-width="1.4"/>
+        <path d="M 78 196 L 78 212 A 18 5 0 0 0 114 212 L 114 196" fill="none" stroke="#10b981" stroke-width="1.4"/>
+        <path d="M 78 204 A 18 5 0 0 0 114 204" fill="none" stroke="#10b981" stroke-width="1" stroke-opacity="0.7"/>
+      </g>
+
+      <!-- Network Nodes -->
+      <circle cx="88" cy="62" r="4.5" fill="#059669" class="pulse"/>
+      <circle cx="198" cy="34" r="3.5" fill="#10b981"/>
+      <circle cx="305" cy="196" r="4" fill="#0d9488"/>
+      <circle cx="212" cy="232" r="3.5" fill="#10b981"/>
+    </g>
+
+    <!-- Left Content Stack -->
+    <g transform="translate(68, 56)">
+      <!-- Status Badge Pill -->
+      <rect x="0" y="0" width="286" height="30" rx="15" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1"/>
+      <circle cx="16" cy="15" r="4.2" fill="#059669" class="pulse"/>
+      <text x="29" y="19.5" class="font-mono pill-text-l">OPEN TO LEARN &amp; COLLABORATE</text>
+
+      <!-- Main Name -->
+      <text x="0" y="96" class="font-sans title-l">Khalkidan<tspan fill="#059669">.</tspan></text>
+
+      <!-- Education & Role -->
+      <text x="2" y="132" class="font-sans subtitle-l">3rd-Year Information Science Student · Haramaya University</text>
+
+      <!-- Emerald Accent Rule -->
+      <rect x="2" y="152" width="76" height="3" rx="1.5" fill="#059669"/>
+
+      <!-- Focus Areas -->
+      <text x="2" y="182" class="font-mono tagline-l">Information Systems  •  Data  •  Full-Stack Web Development<tspan class="blink" fill="#059669"> _</tspan></text>
+
+      <!-- Handle Footer -->
+      <text x="2" y="216" class="font-mono meta-text-l">github.com/KhalkidanAK</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.5" ry="17.5" fill="none" stroke="url(#border-grad-l)" stroke-width="1.2"/>
+</svg>

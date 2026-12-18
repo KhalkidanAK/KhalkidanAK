@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Footer divider">
+  <defs>
+    <linearGradient id="f-bg-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090f1d"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0a2220"/>
+    </linearGradient>
+    <linearGradient id="f-line-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#059669" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="70%" stop-color="#059669" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1200" height="72" rx="14" ry="14" fill="url(#f-bg-dark)" stroke="#1e293b" stroke-width="1"/>
+  <rect x="140" y="0" width="920" height="2" fill="url(#f-line-dark)"/>
+  <circle cx="520" cy="36" r="2.5" fill="#10b981" opacity="0.6"/>
+  <circle cx="680" cy="36" r="2.5" fill="#10b981" opacity="0.6"/>
+  <text x="600" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#94a3b8" letter-spacing="0.8">Built with curiosity · @KhalkidanAK</text>
+</svg>
